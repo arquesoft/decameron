@@ -146,14 +146,20 @@ wMDAwMDAwMDAwMDA
 </Icon>
 				<AppliesTo>
 					<Apply type="Component">
+						<Property name="_tagGroupings" value="Sistema=Relaciones;Servidor=Relaciones;Administrador=Gestión;Ambiente=Gestión;Puerto=General;Motor base de datos=General;Versión base de datos=General;Tipo de servicio=General;Rol=General;"/>
+						<Property name="_tagGroups" value="Relaciones,Gestión,General"/>
 						<Property name="isIndirectlyInstantiated" value="true"/>
 					</Apply>
 				</AppliesTo>
 				<TaggedValues>
+					<Tag name="Administrador" type="" description="" unit="" values="" default=""/>
 					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
-					<Tag name="IP" type="" description="" unit="" values="" default=""/>
 					<Tag name="Motor base de datos" type="" description="" unit="" values="" default=""/>
 					<Tag name="Puerto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Rol" type="" description="" unit="" values="" default=""/>
+					<Tag name="Servidor" type="" description="" unit="" values="" default=""/>
+					<Tag name="Sistema" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo de servicio" type="" description="" unit="" values="" default=""/>
 					<Tag name="Versión base de datos" type="" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
